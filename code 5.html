@@ -1,0 +1,63 @@
+<html>
+<head>
+    <title>Student Registration form</title>
+</head>
+<body>
+    <h1 align="center" > Student Registration Form</h1>
+    <hr>
+    <form>
+
+        <p>
+            <label for="name"><b>Name:</b></label>
+            <input type="text" id="name" name="name" placeholder="Enter your Name" required>
+        </p>
+        <p>
+            <label for="email"><b>Email:</b></label>
+            <input type="email" id="email" name="email" placeholder="Enter your Email" required>
+        </p>
+        <p>
+            <label for="password"><b>Password:</b></label>
+            <input type="password" id="password" name="password" placeholder="Enter your Password" required>  
+        </p>          
+        <p>
+            <label for="gender"><b>Gender:  </b></label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label>
+        </p>
+        <p>
+            <label for="dob"><b>Date of Birth:  </b></label>
+            <input type="date" id="dob" name="dob" required>    
+        </p>
+
+        <p>
+            <label for="course"><b>Course:</b></label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="BCA">BCA</option>
+                <option value="BSC">BSC</option>
+                <option value="BCOM">BCOM</option>
+                <option value="BA">BA</option>
+                <option value="Btech">Btech</option>
+            </select>
+        <p>
+            <label for="phone number"><b>Phone Number:</b></label>
+            <input type="tel" id="phone number" name="phone number" placeholder="Enter your Phone Number" required>
+        </p>    
+        </p>
+        <p>
+            <label for="address"><b>Address:</b></label>
+            <textarea id="address" name="address" placeholder="Enter your Address" required></textarea>
+        </p>
+
+
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+    </form>
+<hr>
+<h4 align="center">&copy; 2026 Student Registration Portal</h4>
+</body>
+</html>
