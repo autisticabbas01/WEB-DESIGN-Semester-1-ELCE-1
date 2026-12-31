@@ -1,0 +1,151 @@
+
+
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            width: 350px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: rgb(0, 0, 0);
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* Underline inputs */
+        .input-line {
+            width: 100%;
+            padding: 10px 0;
+            margin-top: 5px;
+            border: none;
+            border-bottom: 1px solid gray;
+            outline: none;
+            background: transparent;
+            box-sizing: border-box;
+        }
+
+        .input-line:focus {
+            border-bottom: 2px solid darkred;
+        }
+
+        .gender {
+            margin-top: 10px;
+        }
+
+        .gender label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        input[type="checkbox"] {
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .terms {
+            font-weight: normal;
+            margin-top: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background-color: darkred;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgb(76, 0, 0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" class="input-line"
+            placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" class="input-line"
+            placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" class="input-line"
+            placeholder="Enter your password" required>
+
+            <label>Gender</label>
+
+            <div class="gender">
+                <input type="checkbox" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="checkbox" id="female" name="gender">
+                <label for="female">Female</label>
+            </div>
+
+            <label>Course</label>
+            <select required>
+                <option value="">Choose Course</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+
+            <div class="terms">
+                <input type="checkbox" required>
+                I agree to terms and conditions
+            </div>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
